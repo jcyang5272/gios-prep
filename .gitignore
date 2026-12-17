@@ -1,0 +1,23 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dylib
+*.dSYM/
+vgcore.*
+
+# Compiled exercises
+week1/main
+week1/drills
+week1/mycopy
+week2/server
+week2/client
+week3/mt_server
+week3/client
